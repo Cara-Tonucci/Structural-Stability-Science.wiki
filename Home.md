@@ -1,48 +1,54 @@
 # Structural Stability Science (SSS)
 
-## Technical Orientation & Repository Wiki
+**Scientific Source Architecture | Research Access | Governance | Professional & Commercial Deployment**
 
-This Wiki provides a public orientation and technical reference surface for Structural Stability Science (SSS), Dimensional Human Field Theory (DHFT), the Structural Identification Method (SIM), and the source-governance architecture surrounding the scientific record.
+**Founded by Cara Tonucci**
 
-This GitHub repository functions as a secondary preservation and technical reference surface. Scientific definitions, structural relations, and canonical mechanics are defined by the originating Source Records.
+Welcome to the Structural Stability Science (SSS) technical orientation and public navigation hub.
 
-## Architecture
+This GitHub Wiki connects the originating scientific record with its distinct research, institutional governance, professional education, and commercial deployment pathways.
 
-**Structural Stability Science (SSS)**  
-Scientific field
+## Start Here — Select Your Destination
 
-**Dimensional Human Field Theory (DHFT)**  
-Foundational explanatory architecture
+### 1. Scientific Publications & Technical Architecture
 
-**Structural Identification Method (SIM)**  
-Formal structural identification method
+**Read the originating science.**
 
-**Invariant variables**
+Access the foundational publications, mathematical architecture, Structural Identification Method (SIM), technical records, and research documentation.
 
-- Load (L)
-- Capacity (C)
-- Boundary (B)
+- [[Scientific Source Records — Zenodo](https://zenodo.org/communities/dhft/records)](https://zenodo.org/communities/dhft/records)
+- [[Full System Repository — Open Science Framework](https://osf.io/9psmd/)](https://osf.io/9psmd/)
+- [[Foundational Architecture — GitHub Wiki](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Foundational-Architecture)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Foundational-Architecture)
+- [[Source Records — GitHub Wiki](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Records)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Records)
 
-## Navigate the Architecture
+### 2. Somatic Rising Institute (SRI)
 
-- [[Foundational Architecture]]
-- [[Source Records]]
-- [[Governance Architecture]]
-- [[Somatic Rising Institute]]
-- [[Research Access]]
+**Scientific Governance | Research & Institutional Access | Scientific Authorization**
 
-## Foundational Source Architecture
+For scientific source integrity, provenance, scholarly inquiry, institutional scientific access, Governed Projection, curriculum and training pathways, and applicable Scientific Governed-Use Authorization & Licensing.
 
-Tonucci, C. (2026). *Dimensional Human Field Theory (DHFT): Architectural Identification of a Closed Explanatory System.* Zenodo.  
-https://doi.org/10.5281/zenodo.19075948
+**[[Explore SRI — Scientific Governance & Access](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Somatic-Rising-Institute)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Somatic-Rising-Institute)**
 
-## Full System Repository
+[[Visit the Official SRI Website](https://somaticrisinginstitute.org/)](https://somaticrisinginstitute.org/)
 
-Open Science Framework (OSF) — SSS/DHFT Full System Repository  
-https://osf.io/9psmd/
+### 3. All The Way Up (ATWU)
 
-## Source Authority
+**Professional Resources | Education | Founder Engagement | Technical & Commercial Deployment**
 
-The Wiki provides orientation, navigation, preservation, and technical reference.
+For Structural Literacy Briefs™, Field Guides, Professional Monographs, professional education, Structural Briefing Room™, Strategic Boundary Briefing™, technical architecture products, Licensed Execution, and organizational or commercial licensing.
 
-DOI-bearing originating Source Records retain their publication identity and source authority.
+**[[Explore ATWU — Professional & Commercial Access](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/All-The-Way-Up)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/All-The-Way-Up)**
+
+[[Visit the Official ATWU Website](https://allthewayupnamaste.com/)](https://allthewayupnamaste.com/)
+
+---
+
+## Scientific Source Authority
+
+**Cara Tonucci** is the Scientific Founder and originating source authority for Structural Stability Science (SSS).
+
+This Wiki is a secondary technical reference and routing surface. The originating scientific Source Records retain authority over scientific definitions, mathematical relations, methodology, and canonical mechanics.
+
+SRI scientific-governance authority and ATWU commercial and deployment rights remain distinct.
+
+**Public access does not independently confer rights beyond the applicable source, authorization, or license conditions.**
