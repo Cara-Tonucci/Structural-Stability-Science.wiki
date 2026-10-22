@@ -1,4 +1,3 @@
-
 # Somatic Rising Institute (SRI)
 
 **Scientific Governance | Research Access | Source Integrity | Scientific Governed Use**
