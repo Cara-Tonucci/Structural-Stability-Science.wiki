@@ -1,3 +1,4 @@
+
 # Structural Stability Science (SSS)
 
 **Scientific Source Architecture | Research Access | Governance | Professional & Commercial Deployment**
@@ -16,10 +17,10 @@ This GitHub Wiki connects the originating scientific record with its distinct re
 
 Access the foundational publications, mathematical architecture, Structural Identification Method (SIM), technical records, and research documentation.
 
-- [[Scientific Source Records — Zenodo](https://zenodo.org/communities/dhft/records)](https://zenodo.org/communities/dhft/records)
-- [[Full System Repository — Open Science Framework](https://osf.io/9psmd/)](https://osf.io/9psmd/)
-- [[Foundational Architecture — GitHub Wiki](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Foundational-Architecture)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Foundational-Architecture)
-- [[Source Records — GitHub Wiki](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Records)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Records)
+- [Scientific Source Records — Zenodo](https://zenodo.org/communities/dhft/records)
+- [Full System Repository — Open Science Framework](https://osf.io/9psmd/)
+- [Foundational Architecture — GitHub Wiki](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Foundational-Architecture)
+- [Source Records — GitHub Wiki](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Records)
 
 ### 2. Somatic Rising Institute (SRI)
 
@@ -27,9 +28,9 @@ Access the foundational publications, mathematical architecture, Structural Iden
 
 For scientific source integrity, provenance, scholarly inquiry, institutional scientific access, Governed Projection, curriculum and training pathways, and applicable Scientific Governed-Use Authorization & Licensing.
 
-**[[Explore SRI — Scientific Governance & Access](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Somatic-Rising-Institute)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Somatic-Rising-Institute)**
+**[Explore SRI — Scientific Governance & Access](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Somatic-Rising-Institute)**
 
-[[Visit the Official SRI Website](https://somaticrisinginstitute.org/)](https://somaticrisinginstitute.org/)
+[Visit the Official SRI Website](https://somaticrisinginstitute.org/)
 
 ### 3. All The Way Up (ATWU)
 
@@ -37,9 +38,9 @@ For scientific source integrity, provenance, scholarly inquiry, institutional sc
 
 For Structural Literacy Briefs™, Field Guides, Professional Monographs, professional education, Structural Briefing Room™, Strategic Boundary Briefing™, technical architecture products, Licensed Execution, and organizational or commercial licensing.
 
-**[[Explore ATWU — Professional & Commercial Access](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/All-The-Way-Up)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/All-The-Way-Up)**
+**[Explore ATWU — Professional & Commercial Access](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/All-The-Way-Up)**
 
-[[Visit the Official ATWU Website](https://allthewayupnamaste.com/)](https://allthewayupnamaste.com/)
+[Visit the Official ATWU Website](https://allthewayupnamaste.com/)
 
 ---
 
