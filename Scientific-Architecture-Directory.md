@@ -1,5 +1,5 @@
 
-# Foundational Scientific Architecture
+# Scientific Architecture Directory
 
 **Structural Stability Science (SSS) | DHFT | SIM | DHP | DSA**
 
