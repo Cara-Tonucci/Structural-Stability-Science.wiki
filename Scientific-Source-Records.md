@@ -23,6 +23,31 @@ Tonucci, C. (2026). *Dimensional Human Field Theory (DHFT): Architectural Identi
 
 [Read the DHFT Foundational Architecture](https://doi.org/10.5281/zenodo.19075948)
 
+
+### DHFT — Minimal Constraint Model
+
+Tonucci, C. (2026). *Load, Capacity, and Boundary: Minimal Constraint Model in Dimensional Human Field Theory (DHFT).* Zenodo.
+
+[Read the Minimal Constraint Model](https://doi.org/10.5281/zenodo.19571715)
+
+### DHP — Mathematical Formalization of Stability Geometry
+
+Tonucci, C. (2026). *Minimal Stability Geometry of Dimensional Human Physics: A Mathematical Formalization within Dimensional Human Field Theory (DHFT).* Zenodo.
+
+[Read the Mathematical Formalization](https://doi.org/10.5281/zenodo.19076075)
+
+### DHP — Foundational Technical Spine
+
+Tonucci, C. (2026). *DHP Spine - Mechanics Layer: Jurisdiction, Authorization, and Derived Authorization in Dimensional Human Field Theory (DHFT).* Zenodo.
+
+[Read the DHP Spine](https://doi.org/10.5281/zenodo.19239242)
+
+### DSA — Foundational Technical Spine
+
+Tonucci, C. (2026). *DSA Spine — Identity, Sovereignty, and Persistence Mechanics in Dimensional Human Field Theory (DHFT).* Zenodo.
+
+[Read the DSA Spine](https://doi.org/10.5281/zenodo.19261744)
+
 ### Structural Identification Method (SIM) — Scientific Method
 
 Tonucci, C. (2026). *Structural Identification Method.* Zenodo.
