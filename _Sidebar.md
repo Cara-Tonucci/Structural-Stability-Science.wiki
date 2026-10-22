@@ -1,5 +1,5 @@
 
-## STRUCTURAL STABILITY SCIENCE
+## Scientific & Institutional Navigation
 
 [Home — Start Here](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki)
 
