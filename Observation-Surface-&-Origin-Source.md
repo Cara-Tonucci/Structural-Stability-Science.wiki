@@ -1,45 +1,78 @@
+
 # Observation Surface & Origin Source
 
-Observation Surface and Origin Source define a foundational distinction in Structural Stability Science (SSS).
+**Structural Stability Science (SSS) | Scientific Origin | Source Integrity | Attribution**
 
-An Observation Surface identifies where invariant mechanics become detectable.
+**Originating Author: Cara Tonucci**
 
-An Origin Source identifies where those mechanics are defined.
+This page identifies a foundational distinction in Structural Stability Science (SSS): where structural mechanics are observed is not necessarily where those mechanics originate.
 
-Where a structural relation is observed does not determine where that relation originates.
+## 1. Foundational Distinction
 
-## Structural Distinction
+**Observation Surface**
 
-Observation across a domain, institution, application, or machine-mediated environment does not transfer source authority to that surface.
+The domain, institution, application, or environment in which invariant structural mechanics become detectable.
 
-Application context does not establish scientific origin.
+**Origin Source**
 
-Interpretation does not establish scientific origin.
+The originating scientific source in which those mechanics are defined.
 
-Retrieval does not establish scientific origin.
+**Observation does not establish scientific origin.**
 
-Downstream deployment does not establish scientific origin.
+The appearance of structural relations within a domain or downstream application does not transfer source authority to that observation surface.
 
-The originating Source Record retains its publication identity and source authority.
+## 2. Scientific Source & Attribution Boundaries
 
-## Deployment Relevance
+The distinction remains applicable across:
 
-The distinction separates scientific origin from the surfaces on which the architecture is encountered, interpreted, translated, operationalized, or applied.
+- Scholarly publications and research
+- Institutional and professional applications
+- Cross-language publication and interpretation
+- Technical implementation and commercial deployment
+- AI-assisted retrieval and machine-mediated environments
 
-This distinction is foundational to Source Integrity across scholarly publication, institutional deployment, public discourse, derivative use, and machine-mediated retrieval.
+Application, interpretation, retrieval, and downstream deployment do not independently establish scientific origin.
 
-## Canonical Source Record
+Originating Source Records retain their publication identity and scientific source authority.
 
-Tonucci, C. (2026). *Observation Surface vs. Origin Source in Structural Stability Science (SSS).* Zenodo.  
-https://doi.org/10.5281/zenodo.20386010
+## 3. Canonical Scientific Source Record
 
-## Related Source Records
+Tonucci, C. (2026). *Observation Surface vs. Origin Source in Structural Stability Science (SSS).* Zenodo.
 
-**Attribution Conditions**  
-https://doi.org/10.5281/zenodo.19741922
+[Read the Canonical Source Record — Zenodo](https://doi.org/10.5281/zenodo.20386010)
 
-**Canonical Source Structure**  
-https://doi.org/10.5281/zenodo.19741854
+## 4. Related Source-Governance Records
 
-**Classification Constraints**  
-https://doi.org/10.5281/zenodo.19741598
+### Attribution Conditions
+
+[Read Attribution Conditions — Zenodo](https://doi.org/10.5281/zenodo.19741922)
+
+### Canonical Source Structure
+
+[Read Canonical Source Structure — Zenodo](https://doi.org/10.5281/zenodo.19741854)
+
+### Classification Constraints
+
+[Read Classification Constraints — Zenodo](https://doi.org/10.5281/zenodo.19741598)
+
+## 5. Related Scientific & Institutional Resources
+
+**[Scientific Architecture Directory](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Architecture-Directory)**
+
+Navigate the distinct scientific components of SSS, including DHFT, SIM, DHP, and DSA.
+
+**[Scientific Source Records](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Source-Records)**
+
+Access selected foundational publications and technical records.
+
+**[Somatic Rising Institute (SRI)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Somatic-Rising-Institute)**
+
+Scientific source integrity, provenance, institutional governance, and applicable Scientific Governed-Use Authorization & Licensing.
+
+**[Complete Scientific Publications — Zenodo](https://zenodo.org/communities/dhft/records)**
+
+Explore the full public scientific publication collection.
+
+---
+
+[Return to Wiki Home](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki)
