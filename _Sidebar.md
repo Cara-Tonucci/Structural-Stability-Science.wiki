@@ -7,12 +7,19 @@
 
 - [Scientific Architecture Directory](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Architecture-Directory)
   - [Structural Stability Science (SSS)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Stability-Science-(SSS))
-  - [Dimensional Human Field Theory (DHFT)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Dimensional-Human-Field-Theory-(DHFT))
   - [Structural Identification Method (SIM)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Identification-Method-(SIM))
+  - [Dimensional Human Field Theory (DHFT)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Dimensional-Human-Field-Theory-(DHFT))
+
+### MATHEMATICAL RESEARCH
+
+- [Mathematical Research Program — SSS](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Mathematical-Research-Program)
+
+Independent mathematical research within SSS, including Adjoint Gain Theory, Navier–Stokes evolution, Fourier observability, mathematical admissibility, and nonlinear correction.
 
 ### SCIENTIFIC PUBLICATIONS
 
 - [Scientific Source Records](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Source-Records)
+- [Scientific Publications & DOI Records — Zenodo](https://zenodo.org/communities/dhft/records)
 
 ### RESEARCH & SCIENTIFIC GOVERNANCE
 
@@ -33,4 +40,21 @@
 ### PRIMARY RESEARCH REPOSITORIES
 
 - [Scientific Publications — Zenodo](https://zenodo.org/communities/dhft/records)
-- [Full System Repository — OSF](https://osf.io/9psmd/)
+- [SSS — Archival Scientific Research & Source Repository (OSF)](https://osf.io/9psmd/)
+
+### INSTITUTIONAL RESOURCES
+
+- [Somatic Rising Institute (SRI)](https://somaticrisinginstitute.org/)
+- [All The Way Up (ATWU)](https://allthewayupnamaste.com/)
+
+---
+
+**Scientific Founder:** Cara Tonucci
+
+**Scientific Field:** Structural Stability Science (SSS)
+
+**Continuing Research Navigation:** GitHub Wiki
+
+**Primary Scientific Publications:** Zenodo
+
+**Historical Scientific Archive:** OSF
