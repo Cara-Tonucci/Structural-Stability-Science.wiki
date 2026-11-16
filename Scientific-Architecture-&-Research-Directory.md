@@ -1,4 +1,4 @@
-# Scientific Architecture Directory
+# Scientific Architecture & Research Directory
 
 **Structural Stability Science (SSS) | Foundational Scientific Architecture | Independent Mathematical Research | Institutional Navigation**
 
