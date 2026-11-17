@@ -3,23 +3,25 @@
 
 [Home — Start Here](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki)
 
-### SCIENTIFIC ARCHITECTURE & RESEARCH
+### SCIENTIFIC ARCHITECTURE
 
-- [Scientific Architecture & Research Directory](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Architecture-Directory)
+[Scientific Architecture & Research Directory](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Architecture-Directory)
 
-**FOUNDATIONAL STRUCTURAL SCIENCE**
+**ORIGINATING SCIENTIFIC METHOD**
+
+- [Structural Identification Method (SIM)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Identification-Method-%28SIM%29)
+
+**SCIENTIFIC FIELD**
 
 - [Structural Stability Science (SSS)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Stability-Science-%28SSS%29)
-- [Structural Identification Method (SIM)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Identification-Method-%28SIM%29)
+
+**FOUNDATIONAL EXPLANATORY THEORY**
+
 - [Dimensional Human Field Theory (DHFT)](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Dimensional-Human-Field-Theory-%28DHFT%29)
 
-Includes originating LCB mechanics, DHP mathematical formalizations, and DSA technical spines.
+### INDEPENDENT MATHEMATICAL RESEARCH
 
-**INDEPENDENT MATHEMATICAL RESEARCH**
-
-- [Mathematical Research Program — SSS](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Mathematical-Research-Program)
-
-Mathematical analysis, order preservation, admissibility, stability, dynamical systems, operator theory, Navier–Stokes investigations, and adjoint observation gain.
+- [Mathematical Research Program](https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Mathematical-Research-Program)
 
 ### SCIENTIFIC PUBLICATIONS & SOURCE RECORDS
 
