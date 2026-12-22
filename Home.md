@@ -1,28 +1,24 @@
 <h1>Structural Stability Science (SSS)</h1>
 
-<p><strong>Foundational Scientific Architecture | Independent Scientific Research | Scientific Publications | Scientific Provenance | Institutional Scientific Stewardship | Differentiated Downstream Access</strong></p>
+<p><strong>Scientific Source Architecture | Independent Mathematical Research | Independent Epistemic Research | Research Methodology | Scientific Governance | Professional &amp; Commercial Architecture</strong></p>
 
-<p><strong>Scientific Founder &amp; Originating Researcher:</strong> Cara Tonucci<br>
-<strong>Institutional Scientific Stewardship:</strong> Somatic Rising Institute (SRI)<br>
-<strong>Repository Classification:</strong> Secondary Scientific Reference, Architectural Preservation &amp; Navigation</p>
+<p><strong>Scientific Founder &amp; Originating Source Authority: Cara Tonucci</strong></p>
 
-<p><a href="https://orcid.org/0009-0003-9048-5821">ORCID: 0009-0003-9048-5821</a></p>
+<p>Welcome to the Structural Stability Science (SSS) public scientific reference and research-navigation hub.</p>
 
-<hr>
+<p>Structural Stability Science (SSS) is the scientific field establishing structural conditions governing stability under Load across admissible system descriptions.</p>
 
-<h2>Repository Identification &amp; Purpose</h2>
+<p>The originating scientific architecture preserves the relationship:</p>
 
-<p>Structural Stability Science (SSS), founded by Cara Tonucci, is the scientific field establishing structural conditions governing stability under Load across admissible system descriptions.</p>
+<p><strong>Structural Identification Method (SIM) &rarr; Structural Stability Science (SSS) &rarr; Dimensional Human Field Theory (DHFT).</strong></p>
 
-<p>The originating scientific architecture incorporates the Structural Identification Method (SIM), Dimensional Human Field Theory (DHFT), and the differentiated co-foundational technical spines of Dimensional Human Physics (DHP) and Dimensional Self Architecture (DSA).</p>
+<p>The Structural Identification Method (SIM) retains its identity as the originating scientific method. Dimensional Human Field Theory (DHFT) retains its identity as a distinct explanatory theory within SSS, including its foundational technical spines of Dimensional Human Physics (DHP) and Dimensional Self Architecture (DSA).</p>
 
-<p>Structural Stability Science also encompasses independently established mathematical and epistemic research programs, methodological investigations, empirical research directions, and domain-specific scientific investigations.</p>
+<p>The independent Mathematical Research Program and independent Epistemic Research Program are situated directly within Structural Stability Science. Each retains its independently specified scientific objects, research questions, methodological conditions, publication lineage, and evidentiary requirements.</p>
 
-<p>This GitHub repository and Wiki provide secondary scientific preservation, architectural identification, contribution-specific Source Records, technical reference, and differentiated institutional and commercial navigation.</p>
+<p>This GitHub Wiki provides secondary scientific reference, architectural identification, research navigation, contribution-specific source routing, and differentiated institutional and professional access.</p>
 
-<p>Originating DOI-bearing scientific publications retain authority over their respective definitions, mathematical statements, methodological conditions, established results, and investigative scope.</p>
-
-<p>The scientific architecture, institutional organization of research, and downstream professional and commercial architecture constitute differentiated structures.</p>
+<p>Originating scientific publications retain primary authority over their respective definitions, scientific relationships, mathematical statements, methodological conditions, and contribution-specific claims.</p>
 
 <hr>
 
@@ -130,6 +126,16 @@
 </tbody>
 </table>
 
+<h3>Foundational Scientific Mechanics &amp; Constraints</h3>
+
+<p>The originating scientific reference architecture includes dedicated references addressing invariant structural variables, Causal Structure, Load Dynamics, Boundary Conditions, Propagation Mechanics, Structural Drift, Ambient Load, formal stability conditions, Structural Measurement, scientific admissibility, projection integrity, and falsifiability.</p>
+
+<p>Foundational mathematical formalizations within DHFT, including Minimal Stability Geometry and the Governing Inequality, retain their originating architectural placement and remain distinguishable from the independent Mathematical Research Program.</p>
+
+<p>The expanded Wiki sidebar provides direct navigation to individual foundational scientific references, associated originating publications, and contribution-specific Source Records.</p>
+
+<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Architecture-%26-Research-Directory"><strong>Explore the Scientific Architecture &amp; Research Directory</strong></a></p>
+
 <h3>Foundational Scientific Objects &amp; Structural Constraints</h3>
 
 <ul>
@@ -196,25 +202,26 @@
 
 <p>Individual mathematical publications retain authority over their respective definitions, assumptions, hypotheses, proofs, established results, and unresolved mathematical conditions.</p>
 
-<h3>Epistemic Research Program</h3>
+<h3>Independent Epistemic Research Program</h3>
 
-<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Research-Program">Independent Epistemic Research Program</a></strong></p>
+<p><strong>Scientific Provenance | Representation &amp; Authority | Evidentiary-Relationship Integrity | Scientific Agency | Investigative Continuity</strong></p>
 
-<p>The program encompasses investigations of scientific agency, scientific provenance, representation, attributed authority, structural correspondence, epistemic substitution, evidentiary dependencies, verification, and preservation of originating scientific relationships across knowledge environments.</p>
+<p>The Epistemic Research Program within Structural Stability Science comprises independently specified investigations concerning scientific knowledge, originating source relationships, representational transformation, evidentiary integrity, and scientific investigative processes.</p>
 
-<h4>Dedicated Scientific References</h4>
+<p>Associated research identities include Source Integrity, Structural Correspondence, Evidentiary-Relationship Integrity, Investigative State, Epistemic Substitution, Computational Substitution, Dependent Corroboration, Architectural Identifiability, Scientific Agency, and Research-Process Provenance.</p>
 
-<ul>
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Integrity">Source Integrity</a></li>
+<p>The individual scientific contributions retain their originating definitions, investigative questions, evidentiary conditions, and publication-specific provenance.</p>
 
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Evidentiary-Relationship-Integrity">Evidentiary-Relationship Integrity</a></li>
-</ul>
+<p>The Epistemic Research Program is situated directly within SSS. It remains distinguishable from the originating DHFT explanatory architecture and the independent Mathematical Research Program.</p>
 
-<h4>Foundational Epistemic Publication</h4>
+<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Research-Program"><strong>Explore the Epistemic Research Program</strong></a></p>
 
-<p>Tonucci, C. (2026). <em>Representation and Authority: Scientific Provenance, Epistemic Substitution, and Evidentiary-Relationship Integrity in Structural Stability Science (SSS).</em></p>
+<h3>Associated Scientific Source Record</h3>
+
+<p>Tonucci, C. (2026). <em>Representation and Authority: Scientific Provenance, Epistemic Substitution, and Evidentiary-Relationship Integrity in Structural Stability Science (SSS).</em> Zenodo.</p>
 
 <p><a href="https://doi.org/10.5281/zenodo.24444807">10.5281/zenodo.24444807</a></p>
+
 
 <p>Continuing research includes Structural Correspondence, Investigative State, Epistemic Substitution, Computational Substitution, Dependent Corroboration, architectural identifiability, bibliographic classification, problem-directed retrieval, and successive corrective operations.</p>
 
@@ -228,7 +235,29 @@
 
 <p>Mathematical proof, scientific identification, computational assistance, empirical verification, and research-process provenance constitute differentiated scientific functions.</p>
 
+<h2>Research Methodology &amp; Scientific Investigative Processes</h2>
+
+<p>Associated methodological investigations within Structural Stability Science address the differentiated functions of originating scientific identification, researcher-directed discovery, mathematical investigation, computational assistance, and preservation of research-process provenance.</p>
+
+<p>These contributions retain their independently specified methodological conditions and contribution-specific scientific identities.</p>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Researcher-Directed-Mathematical-Discovery"><strong>Researcher-Directed Mathematical Discovery</strong></a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/AI-Assisted-Scientific-Interlocution"><strong>AI-Assisted Scientific Interlocution</strong></a></li>
+</ul>
+
+<p>Researcher agency, mathematical discovery, computational execution, scientific authorship, and independent verification retain differentiated functions.</p>
+
+<h3>Associated Scientific Source Record</h3>
+
+<p>Tonucci, C. (2026). <em>Researcher-Directed Mathematical Discovery Through Structural Identification and AI-Assisted Scientific Interlocution.</em> Zenodo.</p>
+
+<p><a href="https://doi.org/10.5281/zenodo.24120306">10.5281/zenodo.24120306</a></p>
+
+
 <hr>
+
 
 <h2>III. Scientific Publications and Source Records</h2>
 
@@ -282,6 +311,41 @@
 <p>Originating source authority does not replace independent scientific criticism, mathematical verification, empirical investigation, or scholarly examination.</p>
 
 <p><a href="https://doi.org/10.5281/zenodo.24318830">Scientific Attribution, Source Provenance, and Conditions of Use in Structural Stability Science (SSS)</a></p>
+
+<h2>Scientific Architecture &amp; Source Preservation</h2>
+
+<p>The Structural Stability Science Wiki preserves differentiated navigation across:</p>
+
+<ul>
+<li>The originating scientific method, scientific field, and foundational explanatory theory.</li>
+
+<li>The foundational technical spines, structural mechanics, formalizations, and scientific constraints of DHFT.</li>
+
+<li>The independent Mathematical Research Program.</li>
+
+<li>The independent Epistemic Research Program.</li>
+
+<li>Research methodology and scientific investigative processes.</li>
+
+<li>Originating scientific publications and contribution-specific Source Records.</li>
+
+<li>Somatic Rising Institute institutional scientific stewardship and scientific governance.</li>
+
+<li>All The Way Up professional, educational, technical, and commercial architecture.</li>
+</ul>
+
+<p>Navigation organization does not independently establish scientific derivation, dependency, equivalence, or institutional authority.</p>
+
+<p>Scientific definitions, mathematical statements, empirical determinations, prospective research questions, computational representations, and downstream applications retain their differentiated evidentiary and architectural identities.</p>
+
+<p>This Wiki functions as a secondary scientific reference and research-navigation resource. Originating scientific publications retain primary authority over their respective contributions.</p>
+
+<p>Preservation of originating scientific claims supports accurate attribution, independent scientific examination, mathematical verification, empirical investigation, and scholarly criticism.</p>
+
+<p>Public access, scientific reference, institutional authorization, and commercial deployment remain subject to their respective applicable conditions.</p>
+
+<p><strong>Architectural Reference Update:</strong> December 22, 2026.</p>
+
 
 <hr>
 
@@ -522,6 +586,29 @@
 <p><a href="https://allthewayupnamaste.com/the-vaults">Official Structural Stability Vaults Access</a></p>
 
 <h3>F. Founder Engagements</h3>
+
+<h3>Founder Engagements</h3>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Briefing-Room%E2%84%A2">Structural Briefing Room&trade;</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Strategic-Boundary-Briefing%E2%84%A2">Strategic Boundary Briefing&trade;</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Briefing-Room%E2%84%A2-Roundtable">Structural Briefing Room&trade; Roundtable</a></li>
+</ul>
+
+<p>Each Founder engagement retains its differentiated professional function, participation conditions, engagement scope, and applicable access pathway.</p>
+Likewise, the Professional Education subsection should link directly to CLE.
+<h3>Professional Education &amp; Scientific Foundations</h3>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Professional-Education-%26-Scientific-Foundations">Professional Education &amp; Scientific Foundations</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Continuing-Legal-Education-(CLE)">Continuing Legal Education (CLE)</a></li>
+</ul>
+
+<p>Professional education, continuing education, scientific foundations, and associated Professional Reference publications retain differentiated educational and commercial functions.</p>
+
 
 <p>Separately scoped Founder engagement pathways include:</p>
 
