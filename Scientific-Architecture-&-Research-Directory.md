@@ -242,6 +242,8 @@
 
 <p>The program examines scientific authority as a provenance-dependent evidentiary relationship and differentiates originating scientific contributions from subsequent human, institutional, and computational representations.</p>
 
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Research-Program">Epistemic Research Program</a></li>
+
 <p>Scientific agency, originating contribution, research-process provenance, computational operation, scientific representation, verification, and attributed authority retain differentiated scientific functions.</p>
 
 <p>The program retains its own scientific objects, methodological relationships, originating publications, investigative lineage, findings, prospective hypotheses, and verification requirements.</p>
