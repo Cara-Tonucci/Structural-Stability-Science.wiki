@@ -100,6 +100,8 @@
 
 <p>The program examines scientific authority as a provenance-dependent evidentiary relationship and differentiates originating scientific contributions from their subsequent human and computational representations.</p>
 
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Research-Program">Epistemic Research Program</a></li>
+
 <h4>Epistemic Research Directions</h4>
 
 <ul>
