@@ -1,4 +1,4 @@
-<h1>Structural Causality</h1>
+<h1>Causal Structure</h1>
 
 <p><strong>Structural Stability Science (SSS) | Dimensional Human Field Theory (DHFT) | Causal Structure | Directional Dependency | Invariant Structural Variables</strong></p>
 
@@ -11,17 +11,22 @@
 
 <h2>Scientific Identification</h2>
 
-<p>Structural Causality concerns the directional dependencies governing system behavior within Dimensional Human Field Theory (DHFT).</p>
+<p>Causal Structure establishes the directional dependencies governing system behavior within Dimensional Human Field Theory (DHFT).</p>
 
 <p>The originating causal structure is specified over the invariant structural variables Load (L), Capacity (C), and Boundary (B).</p>
 
-<p>Causal relations are structural and non-interpretive. They constrain how changes in system state occur under Load without introducing additional variables or domain-specific explanatory constructs.</p>
+<p>Causal relations are structural and non-interpretive. They constrain changes in system state under Load without introducing additional structural variables or domain-specific explanatory constructs.</p>
 
-<hr>
+<p>The originating directional dependencies remain invariant across admissible system descriptions.</p>
 
 <h2>Originating Scientific Source Record</h2>
 
-<p>Tonucci, C. (2026). <em>Causal Structure: Load, Capacity, and Boundary in Dimensional Human Field Theory (DHFT).</em> DHFT Technical Note: Causal Structure. April 14, 2026. Version 1.</p>
+<p>Tonucci, C. (2026). <em>Causal Structure: Load, Capacity, and Boundary in Dimensional Human Field Theory (DHFT).</em> DHFT Technical Note. April 14, 2026. Version 1.</p>
+
+<p><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.19572054">10.5281/zenodo.19572054</a></p>
+
+
+<hr>
 
 <p>The originating technical record establishes the directional causal relations governing Load exposure, Capacity constraint, Boundary conditions, and system state.</p>
 
