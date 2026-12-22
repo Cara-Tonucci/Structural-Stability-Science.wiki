@@ -91,6 +91,18 @@
 <li>Dimensional Self Architecture (DSA).</li>
 </ul>
 
+<h3>Identity Harmonics — Architectural Bridge</h3>
+
+<p><strong>Classification:</strong> Foundational Architectural Bridge Domain within DHFT</p>
+
+<p>Identity Harmonics governs the architectural coupling between Dimensional Human Physics (DHP) and Dimensional Self Architecture (DSA) while preserving their differentiated scientific identities and non-reducibility.</p>
+
+<p>Identity Harmonics does not constitute a third co-foundational technical spine.</p>
+
+<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Identity-Harmonics"><strong>Explore Identity Harmonics — Architectural Bridge</strong></a></p>
+
+<hr>
+
 <p>Identity Harmonics constitutes the bridge domain governing coupling between the two spines without architectural collapse.</p>
 
 <p>Architectural closure concerns dependency completeness and preservation of governing scientific relationships. It does not constitute immunity from falsification, mathematical examination, or empirical investigation.</p>
@@ -293,6 +305,64 @@
 <li>Representational transformations across human and machine-mediated knowledge systems.</li>
 </ul>
 
+<h3>Dedicated Epistemic Research References</h3>
+
+<p>The following secondary scientific references provide contribution-specific navigation across the independent Epistemic Research Program.</p>
+
+<h4>Scientific Representation &amp; Source Relationships</h4>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Integrity">Source Integrity</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Correspondence">Structural Correspondence</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Evidentiary-Relationship-Integrity">Evidentiary-Relationship Integrity</a></li>
+</ul>
+
+<h4>Representational Transformation &amp; Verification</h4>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Substitution">Epistemic Substitution</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Computational-Substitution">Computational Substitution</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Dependent-Corroboration">Dependent Corroboration</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Architectural-Identifiability">Architectural Identifiability</a></li>
+</ul>
+
+<h4>Scientific Agency &amp; Investigative Continuity</h4>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Agency">Scientific Agency</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Research-Process-Provenance">Research-Process Provenance</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Investigative-State">Investigative State</a></li>
+</ul>
+
+<p>These navigational groupings do not constitute an additional canonical scientific taxonomy or imply that each reference corresponds to a separate originating publication.</p>
+
+<p>Individual scientific objects, distinctions, claims, investigative findings, hypotheses, and verification conditions remain governed by their contribution-specific Source Records.</p>
+
+<h3>Associated Research Methodology &amp; Scientific Investigative Processes</h3>
+
+<p>Associated methodological investigations address researcher-directed scientific discovery and the differentiated functions of computational assistance within scientific investigation.</p>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Researcher-Directed-Mathematical-Discovery">Researcher-Directed Mathematical Discovery</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/AI-Assisted-Scientific-Interlocution">AI-Assisted Scientific Interlocution</a></li>
+</ul>
+
+<h4>Associated Originating Source Record</h4>
+
+<p>Tonucci, C. (2026). <em>Researcher-Directed Mathematical Discovery Through Structural Identification and AI-Assisted Scientific Interlocution.</em> Zenodo.</p>
+
+<p><a href="https://doi.org/10.5281/zenodo.24120306">10.5281/zenodo.24120306</a></p>
+
+<p>These methodological references maintain relationships with mathematical and epistemic investigation without establishing exclusive subordination to either independent research program.</p>
+
 <h3>Epistemic Investigative State &amp; Verification Conditions</h3>
 
 <p>Investigative State encompasses scientific objects, assumptions, findings, hypotheses, identified obstructions, verification requirements, proof obligations, and dependencies governing continuation at a specified point in an investigation.</p>
@@ -311,57 +381,163 @@
 
 <p>The originating scientific record extends beyond foundational architectural identification and technical spine publications.</p>
 
-<p>Individual scientific records define or examine differentiated mechanics, derived structural conditions, methodological constraints, formal relationships, measurement conditions, and scientific governance.</p>
+<p>Individual scientific records define or examine differentiated structural mechanics, derived structural conditions, methodological constraints, formal relationships, measurement conditions, and scientific governance.</p>
+
+<p>These contributions retain their originating scientific identities, structural relationships, applicable conditions, and contribution-specific publication provenance.</p>
+
+<hr>
+
+<h3>Invariant Structural Variables</h3>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Load,-Capacity-and-Boundary"><strong>Load, Capacity and Boundary</strong></a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Variable-Invariance">Variable Invariance</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Load-Non-Decomposition">Load Non-Decomposition</a></li>
+</ul>
+
+<p>The invariant structural variables retain their originating identities and governing relationships across admissible system descriptions.</p>
+
+<hr>
 
 <h3>Structural Mechanics &amp; System Conditions</h3>
 
 <ul>
-<li>Load–Capacity–Boundary Mechanics.</li>
-<li>Load Non-Decomposition.</li>
-<li>Ambient Load.</li>
-<li>Structural Drift.</li>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Boundary-Conditions">Boundary Conditions</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Causal-Structure">Causal Structure</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Load-Dynamics">Load Dynamics</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Propagation-Mechanics">Propagation Mechanics</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Ambient-Load">Ambient Load</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Drift">Structural Drift</a></li>
+</ul>
+
+<h4>Additional Associated Scientific Records &amp; Structural Conditions</h4>
+
+<ul>
 <li>Load Displacement Through Ambiguity.</li>
-<li>Propagation Mechanics.</li>
-<li>Causal Structure.</li>
+
+<li>Effective Load.</li>
+
 <li>System State and Failure Conditions.</li>
+
+<li>Non-Isolation Condition.</li>
+
 <li>Jurisdiction, Authorization, and Derived Authorization.</li>
+
 <li>Structural Identity, Sovereignty, and Persistence.</li>
 </ul>
 
-<h3>Mathematical Formalization &amp; Structural Measurement</h3>
+<p>The additional identities remain accessible through their applicable originating scientific publications and associated technical records.</p>
+
+<p>Inclusion within a common navigational category does not establish equivalence among differentiated structural mechanics or scientific contributions.</p>
+
+<hr>
+
+<h3>Foundational Formal Mechanics &amp; Mathematical Representation</h3>
 
 <ul>
 <li>Minimal Constraint Model.</li>
-<li>Governing Inequality.</li>
-<li>Minimal Stability Geometry.</li>
-<li>Load Dynamics.</li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Governing-Inequality">Governing Inequality</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Minimal-Stability-Geometry">Minimal Stability Geometry</a></li>
+
 <li>Distributed Propagation Mechanics.</li>
-<li>Structural Measurement of System Conditions.</li>
-<li>Derived Structural Performance Measures.</li>
 </ul>
 
-<h3>Scientific &amp; Methodological Constraints</h3>
+<p>Foundational mathematical formalizations within DHFT retain their originating structural dependencies, mathematical specifications, applicable assumptions, and validity conditions.</p>
+
+<p>These contributions remain distinguishable from the independent Mathematical Research Program within Structural Stability Science.</p>
+
+<p>Common scientific placement does not independently establish mathematical equivalence or derivation.</p>
+
+<hr>
+
+<h3>Structural Measurement &amp; Derived Structural Conditions</h3>
 
 <ul>
-<li>Admissibility Conditions.</li>
-<li>Falsifiability Conditions.</li>
-<li>Variable Invariance.</li>
-<li>Dependency Ordering.</li>
-<li>Scope Closure.</li>
-<li>Architectural Non-Collapse.</li>
-<li>Observation Surface and Origin Source.</li>
-<li>Interpretation and Understanding Boundary.</li>
-<li>Cross-Language Scientific Instantiation.</li>
-<li>Scientific Source Governance and Attribution.</li>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Measurement">Structural Measurement</a></li>
+
+<li>Derived Structural Performance Measures.</li>
+
+<li>Nervous System Intelligence (NSI).</li>
 </ul>
 
-<p>Each technical publication retains its individual scientific function, governing assumptions, source dependencies, and DOI-bearing publication identity.</p>
+<p>Structural measurement, mathematical representation, derived performance measures, and empirical operationalization retain differentiated scientific functions.</p>
 
-<p>Formal representations, measurement conditions, derived structural categories, methodological constraints, and governance records do not constitute interchangeable scientific objects.</p>
+<p>Identification of measurement conditions does not independently establish a validated empirical measurement instrument or completed empirical determination.</p>
 
-<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Source-Records">Explore Scientific Source Records — GitHub Wiki</a></p>
+<hr>
 
-<p><a href="https://zenodo.org/communities/dhft/records">Explore the Scientific Publication Collection — Zenodo</a></p>
+<h3>Scientific Constraints &amp; Validity Conditions</h3>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Admissibility-Conditions">Admissibility Conditions</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Falsifiability-Conditions">Falsifiability Conditions</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Variable-Invariance">Variable Invariance</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Projection-Integrity-Constraint">Projection Integrity Constraint</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Interpretation%E2%80%93Understanding-Boundary">Interpretation–Understanding Boundary</a></li>
+
+<li>Dependency Ordering.</li>
+
+<li>Scope Closure.</li>
+
+<li>Architectural Non-Collapse.</li>
+</ul>
+
+<p>Scientific constraints govern their respective originating scientific relationships, admissibility conditions, representational boundaries, and structural validity requirements.</p>
+
+<p>Constraints established within DHFT do not independently extend to unrelated mathematical or epistemic objects solely through their placement within Structural Stability Science.</p>
+
+<hr>
+
+<h3>Scientific Projection &amp; Representational Continuity</h3>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Observation-Surface-%26-Origin-Source">Observation Surface &amp; Origin Source</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Cross-Language-Scientific-Records">Cross-Language Scientific Records</a></li>
+</ul>
+
+<p>Scientific projection, language instantiation, observation, representation, and originating scientific definition retain differentiated functions.</p>
+
+<p>Scientific relationships remain subject to their originating structural conditions and contribution-specific Source Records.</p>
+
+<hr>
+
+<h3>Scientific Source Governance &amp; Attribution</h3>
+
+<p>Scientific source governance and attribution records address differentiated conditions governing canonical source continuity, scientific representation, attribution, and applicable use boundaries.</p>
+
+<p>Scientific governance records remain distinguishable from originating structural mechanics, scientific validity conditions, mathematical proof requirements, and empirical verification.</p>
+
+<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Governance-%26-Deployment-Boundaries">Source Governance &amp; Deployment Boundaries</a></p>
+
+<hr>
+
+<h3>Contribution-Specific Scientific Provenance</h3>
+
+<p>Each originating technical publication retains its individual scientific function, governing assumptions, source dependencies, applicable scope, and DOI-bearing publication identity.</p>
+
+<p>Formal representations, measurement conditions, derived structural categories, methodological constraints, scientific-governance records, and institutional access mechanisms do not constitute interchangeable scientific objects.</p>
+
+<p>The navigational organization of this directory does not modify originating scientific dependency order or establish additional scientific relationships.</p>
+
+<p>Dedicated Wiki references provide secondary scientific identification and source navigation. Scientific identities without dedicated Wiki references remain accessible through their respective originating publications.</p>
+
+<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Source-Records"><strong>Explore Scientific Source Records — GitHub Wiki</strong></a></p>
+
+<p><a href="https://zenodo.org/communities/dhft/records"><strong>Explore the Originating Scientific Publication Collection — Zenodo</strong></a></p>
 
 <hr>
 
