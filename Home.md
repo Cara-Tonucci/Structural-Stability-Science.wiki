@@ -376,11 +376,11 @@
 
 <li><a href="https://somaticrisinginstitute.org/academic-and-scientific">Academic &amp; Scientific Access</a></li>
 
-<li>Institutional Research Initiatives.</li>
+<li><a href="https://somaticrisinginstitute.org/academic-and-scientific">Institutional Research Initiatives</a></li>
 
-<li>Prospective Research Collaboration &amp; Institutional Affiliation.</li>
+<li><a href="https://somaticrisinginstitute.org/academic-and-scientific">Prospective Research Collaboration &amp; Institutional Affiliation</a></li>
 
-<li>Scientific Research Funding &amp; Support.</li>
+<li><a href="https://somaticrisinginstitute.org/academic-and-scientific">Scientific Research Funding &amp; Support</a></li>
 </ul>
 
 <h3>Scientific Governance &amp; Source Stewardship</h3>
