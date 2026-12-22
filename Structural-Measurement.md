@@ -137,8 +137,7 @@
 
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Drift">Structural Drift</a></li>
 
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Causality">Structural Causality</a></li>
-</ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Causal-Structure">Causal Structure</a></li>
 
 <hr>
 
