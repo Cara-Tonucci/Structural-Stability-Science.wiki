@@ -1,4 +1,3 @@
-
 # All The Way Up (ATWU)
 
 **Professional Education | Applied Structural Literacy™ | Founder Engagement | Technical & Commercial Deployment**
