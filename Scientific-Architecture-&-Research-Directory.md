@@ -4,6 +4,24 @@
 
 <p><strong>Scientific Founder &amp; Originating Source Authority: Cara Tonucci</strong></p>
 
+## Originating Scientific Architecture
+
+**Structural Identification Method (SIM) → Structural Stability Science (SSS) → Dimensional Human Field Theory (DHFT)**
+
+The originating scientific method, scientific field, and explanatory theory retain their respective scientific identities, functions, and governing relationships.
+
+Originating scientific architecture, scientific representation, and attributed authority are non-equivalent.
+
+### Associated Scientific References
+
+- [[Structural Identification Method (SIM)]]
+- [[Structural Stability Science (SSS)]]
+- [[Dimensional Human Field Theory (DHFT)]]
+- [[Architectural Identifiability]]
+- [[Scientific Attribution]]
+- [[Attributed Authority]]
+- [[Structural Correspondence]]
+
 <p><strong>Architectural Reference Update:</strong> December 22, 2026.</p>
 
 <p>This directory identifies the differentiated scientific components, methodological relationships, publication lineages, research programs, domain-specific investigations, and institutional relationships within Structural Stability Science (SSS).</p>
