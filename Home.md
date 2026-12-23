@@ -12,7 +12,7 @@
 
 <p><strong>Structural Identification Method (SIM) &rarr; Structural Stability Science (SSS) &rarr; Dimensional Human Field Theory (DHFT).</strong></p>
 
-<p>The Structural Identification Method (SIM) retains its identity as the originating scientific method. Dimensional Human Field Theory (DHFT) retains its identity as a distinct explanatory theory within SSS, including its foundational technical spines of Dimensional Human Physics (DHP) and Dimensional Self Architecture (DSA).</p>
+<p>The Structural Identification Method (SIM) retains its identity as the originating scientific method. Dimensional Human Field Theory (DHFT) retains its identity as a distinct explanatory theory within SSS, including its co-foundational technical spines of Dimensional Human Physics (DHP) and Dimensional Self Architecture (DSA).</p>
 
 <p>The independent Mathematical Research Program and independent Epistemic Research Program are situated directly within Structural Stability Science. Each retains its independently specified scientific objects, research questions, methodological conditions, publication lineage, and evidentiary requirements.</p>
 
@@ -40,22 +40,37 @@
 
 <tr>
 <td><a href="#ii-independent-scientific-research-programs">Independent Scientific Research Programs</a></td>
-<td>Mathematical, epistemic, methodological, and continuing scientific investigations.</td>
+<td>Independent mathematical and epistemic research.</td>
 </tr>
 
 <tr>
-<td><a href="#iii-scientific-publications-and-source-records">Scientific Publications &amp; Source Records</a></td>
+<td><a href="#iii-research-methodology-and-scientific-investigative-processes">Research Methodology &amp; Scientific Investigative Processes</a></td>
+<td>Scientific identification, researcher-directed discovery, computational assistance, and investigative provenance.</td>
+</tr>
+
+<tr>
+<td><a href="#iv-scientific-publications-and-source-records">Scientific Publications &amp; Source Records</a></td>
 <td>Originating publications, scientific provenance, archival preservation, and scholarly access.</td>
 </tr>
 
 <tr>
-<td><a href="#iv-somatic-rising-institute-sri">Somatic Rising Institute (SRI)</a></td>
+<td><a href="#v-somatic-rising-institute-sri">Somatic Rising Institute (SRI)</a></td>
 <td>Institutional scientific research, stewardship, governance, academic access, and scientific authorization.</td>
 </tr>
 
 <tr>
-<td><a href="#v-all-the-way-up-namaste-atwu">All The Way Up Namaste (ATWU)</a></td>
+<td><a href="#vi-all-the-way-up-namaste-atwu">All The Way Up Namaste (ATWU)</a></td>
 <td>Separately classified downstream professional applications, commercial publications, education, technical assets, and licensing.</td>
+</tr>
+
+<tr>
+<td><a href="#vii-differentiated-institutional-and-commercial-engagement">Institutional &amp; Commercial Engagement</a></td>
+<td>Differentiated research, institutional, professional, and commercial access pathways.</td>
+</tr>
+
+<tr>
+<td><a href="#viii-architectural-preservation-and-continuing-development">Architectural Preservation</a></td>
+<td>Scientific identity, contribution-specific provenance, and continuing research infrastructure.</td>
 </tr>
 
 </tbody>
@@ -69,7 +84,7 @@
 
 <p>The originating scientific method, scientific field, and foundational explanatory system retain differentiated identities, functions, and scientific dependencies.</p>
 
-<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Architecture-&-Research-Directory">Scientific Architecture &amp; Research Directory</a></strong></p>
+<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Architecture-%26-Research-Directory">Scientific Architecture &amp; Research Directory</a></strong></p>
 
 <h3>Originating Scientific Method</h3>
 
@@ -126,33 +141,144 @@
 </tbody>
 </table>
 
-<h3>Foundational Scientific Mechanics &amp; Constraints</h3>
+<hr>
 
-<p>The originating scientific reference architecture includes dedicated references addressing invariant structural variables, Causal Structure, Load Dynamics, Boundary Conditions, Propagation Mechanics, Structural Drift, Ambient Load, formal stability conditions, Structural Measurement, scientific admissibility, projection integrity, and falsifiability.</p>
+<h3>Foundational Scientific Mechanics, Constraints &amp; Technical Records</h3>
 
-<p>Foundational mathematical formalizations within DHFT, including Minimal Stability Geometry and the Governing Inequality, retain their originating architectural placement and remain distinguishable from the independent Mathematical Research Program.</p>
+<p>The originating scientific record extends beyond foundational architectural identification and technical spine publications.</p>
 
-<p>The expanded Wiki sidebar provides direct navigation to individual foundational scientific references, associated originating publications, and contribution-specific Source Records.</p>
+<p>Individual scientific records define or examine differentiated structural mechanics, derived structural conditions, methodological constraints, formal relationships, measurement conditions, and scientific governance.</p>
 
-<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Architecture-%26-Research-Directory"><strong>Explore the Scientific Architecture &amp; Research Directory</strong></a></p>
+<p>These contributions retain their originating scientific identities, structural relationships, applicable conditions, and contribution-specific publication provenance.</p>
 
-<h3>Foundational Scientific Objects &amp; Structural Constraints</h3>
+<h4>Invariant Structural Variables</h4>
 
 <ul>
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Load,-Capacity-and-Boundary">Load, Capacity and Boundary (L–C–B)</a></li>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Load,-Capacity-and-Boundary"><strong>Load, Capacity and Boundary</strong></a></li>
 
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Admissibility-Conditions">Admissibility Conditions</a></li>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Variable-Invariance">Variable Invariance</a></li>
 
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Drift">Structural Drift</a></li>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Load-Non-Decomposition">Load Non-Decomposition</a></li>
+</ul>
+
+<p>The invariant structural variables retain their originating identities and governing relationships across admissible system descriptions.</p>
+
+<h4>Structural Mechanics &amp; System Conditions</h4>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Boundary-Conditions">Boundary Conditions</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Causal-Structure">Causal Structure</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Load-Dynamics">Load Dynamics</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Propagation-Mechanics">Propagation Mechanics</a></li>
 
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Ambient-Load">Ambient Load</a></li>
 
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Observation-Surface-&-Origin-Source">Observation Surface &amp; Origin Source</a></li>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Drift">Structural Drift</a></li>
 </ul>
 
-<p>Additional originating scientific contributions address stability geometry, governing inequalities, Load dynamics, variable invariance, propagation mechanics, causality, structural measurement, falsifiability, projection integrity, and associated structural constraints.</p>
+<h4>Additional Associated Scientific Records &amp; Structural Conditions</h4>
 
-<p>Contribution-specific definitions and governing relationships remain established by the originating scientific publications.</p>
+<ul>
+<li>Load Displacement Through Ambiguity.</li>
+<li>Effective Load.</li>
+<li>System State and Failure Conditions.</li>
+<li>Non-Isolation Condition.</li>
+<li>Jurisdiction, Authorization, and Derived Authorization.</li>
+<li>Structural Identity, Sovereignty, and Persistence.</li>
+</ul>
+
+<p>These additional identities remain accessible through their applicable originating scientific publications and associated technical records.</p>
+
+<p>Inclusion within a common navigational category does not establish equivalence among differentiated structural mechanics or scientific contributions.</p>
+
+<h4>Foundational Formal Mechanics &amp; Mathematical Representation</h4>
+
+<ul>
+<li><a href="https://doi.org/10.5281/zenodo.19571715">Minimal Constraint Model</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Governing-Inequality">Governing Inequality</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Minimal-Stability-Geometry">Minimal Stability Geometry</a></li>
+
+<li>Distributed Propagation Mechanics.</li>
+</ul>
+
+<p>Foundational mathematical formalizations within DHFT retain their originating structural dependencies, mathematical specifications, applicable assumptions, and validity conditions.</p>
+
+<p>These contributions remain distinguishable from the independent Mathematical Research Program within Structural Stability Science.</p>
+
+<p>Common scientific placement does not independently establish mathematical equivalence or derivation.</p>
+
+<h4>Structural Measurement &amp; Derived Structural Conditions</h4>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Measurement">Structural Measurement</a></li>
+
+<li>Derived Structural Performance Measures.</li>
+
+<li><a href="https://doi.org/10.5281/zenodo.19574134">Nervous System Intelligence (NSI)</a></li>
+</ul>
+
+<p>Structural measurement, mathematical representation, derived performance measures, and empirical operationalization retain differentiated scientific functions.</p>
+
+<p>Identification of measurement conditions does not independently establish a validated empirical measurement instrument or completed empirical determination.</p>
+
+<h4>Scientific Constraints &amp; Validity Conditions</h4>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Admissibility-Conditions">Admissibility Conditions</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Falsifiability-Conditions">Falsifiability Conditions</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Projection-Integrity-Constraint">Projection Integrity Constraint</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Interpretation%E2%80%93Understanding-Boundary">Interpretation–Understanding Boundary</a></li>
+
+<li>Dependency Ordering.</li>
+<li>Scope Closure.</li>
+<li>Architectural Non-Collapse.</li>
+</ul>
+
+<p>Scientific constraints govern their respective originating scientific relationships, admissibility conditions, representational boundaries, and structural validity requirements.</p>
+
+<p>Constraints established within DHFT do not independently extend to unrelated mathematical or epistemic objects solely through their placement within Structural Stability Science.</p>
+
+<h4>Scientific Projection &amp; Representational Continuity</h4>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Observation-Surface-%26-Origin-Source">Observation Surface &amp; Origin Source</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Cross-Language-Scientific-Records">Cross-Language Scientific Records</a></li>
+</ul>
+
+<p>Scientific projection, language instantiation, observation, representation, and originating scientific definition retain differentiated functions.</p>
+
+<p>Spanish-language parallel instantiation and associated language constraints preserve the identities, definitions, and relationships of originating scientific objects across linguistic representation.</p>
+
+<h4>Scientific Source Governance &amp; Attribution</h4>
+
+<p>Scientific source governance and attribution records address differentiated conditions governing canonical source continuity, scientific representation, attribution, and applicable use boundaries.</p>
+
+<p>Scientific governance records remain distinguishable from originating structural mechanics, scientific validity conditions, mathematical proof requirements, and empirical verification.</p>
+
+<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Governance-%26-Deployment-Boundaries">Source Governance &amp; Deployment Boundaries</a></p>
+
+<h4>Contribution-Specific Scientific Provenance</h4>
+
+<p>Each originating technical publication retains its individual scientific function, governing assumptions, source dependencies, applicable scope, and DOI-bearing publication identity.</p>
+
+<p>Formal representations, measurement conditions, derived structural categories, methodological constraints, scientific-governance records, and institutional access mechanisms do not constitute interchangeable scientific objects.</p>
+
+<p>Dedicated Wiki references provide secondary scientific identification and source navigation. Scientific identities without dedicated Wiki references remain accessible through their respective originating publications.</p>
+
+<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Source-Records"><strong>Explore Scientific Source Records — GitHub Wiki</strong></a></p>
+
+<p><a href="https://zenodo.org/communities/dhft/records"><strong>Explore the Originating Scientific Publication Collection — Zenodo</strong></a></p>
+
+<hr>
 
 <h3>Domain-Specific Scientific Research</h3>
 
@@ -172,12 +298,6 @@
 
 <p>Domain placement identifies the context of investigation, projection, governance, or application. It does not independently establish scientific origin or equivalence among contributions.</p>
 
-<h3>Cross-Language Scientific Continuity</h3>
-
-<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Cross-Language-Scientific-Records">Cross-Language Scientific Records</a></p>
-
-<p>Spanish-language parallel instantiation and associated language constraints preserve the identities, definitions, and relationships of originating scientific objects across linguistic representation.</p>
-
 <hr>
 
 <h2>II. Independent Scientific Research Programs</h2>
@@ -186,7 +306,7 @@
 
 <p>Their placement within SSS does not independently establish derivation from DHFT or require instantiation of Load–Capacity–Boundary mechanics.</p>
 
-<h3>Mathematical Research Program</h3>
+<h3>Independent Mathematical Research Program</h3>
 
 <p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Mathematical-Research-Program">Independent Mathematical Research Program</a></strong></p>
 
@@ -196,11 +316,15 @@
 
 <p>Adjoint Gain Theory constitutes an independently identifiable mathematical research architecture within the program.</p>
 
+<h4>Associated Scientific Source Records</h4>
+
 <p><a href="https://doi.org/10.5281/zenodo.24117919">Adjoint Gain Theory: Structural Identification and Mathematical Architecture</a></p>
 
 <p><a href="https://doi.org/10.5281/zenodo.24320979">Mathematical Research in Structural Stability Science: Institutional Placement, Research Lineage, and Non-Equivalence</a></p>
 
 <p>Individual mathematical publications retain authority over their respective definitions, assumptions, hypotheses, proofs, established results, and unresolved mathematical conditions.</p>
+
+<hr>
 
 <h3>Independent Epistemic Research Program</h3>
 
@@ -208,36 +332,61 @@
 
 <p>The Epistemic Research Program within Structural Stability Science comprises independently specified investigations concerning scientific knowledge, originating source relationships, representational transformation, evidentiary integrity, and scientific investigative processes.</p>
 
-<p>Associated research identities include Source Integrity, Structural Correspondence, Evidentiary-Relationship Integrity, Investigative State, Epistemic Substitution, Computational Substitution, Dependent Corroboration, Architectural Identifiability, Scientific Agency, and Research-Process Provenance.</p>
+<p>The program is situated directly within SSS. It remains distinguishable from the originating DHFT explanatory architecture and the independent Mathematical Research Program.</p>
 
-<p>The individual scientific contributions retain their originating definitions, investigative questions, evidentiary conditions, and publication-specific provenance.</p>
+<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Research-Program">Explore the Epistemic Research Program</a></strong></p>
 
-<p>The Epistemic Research Program is situated directly within SSS. It remains distinguishable from the originating DHFT explanatory architecture and the independent Mathematical Research Program.</p>
+<h4>Scientific Representation &amp; Source Relationships</h4>
 
-<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Research-Program"><strong>Explore the Epistemic Research Program</strong></a></p>
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Integrity">Source Integrity</a></li>
 
-<h3>Associated Scientific Source Record</h3>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Correspondence">Structural Correspondence</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Evidentiary-Relationship-Integrity">Evidentiary-Relationship Integrity</a></li>
+</ul>
+
+<h4>Representational Transformation &amp; Verification</h4>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Substitution">Epistemic Substitution</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Computational-Substitution">Computational Substitution</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Dependent-Corroboration">Dependent Corroboration</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Architectural-Identifiability">Architectural Identifiability</a></li>
+</ul>
+
+<h4>Scientific Agency &amp; Investigative Continuity</h4>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Agency">Scientific Agency</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Research-Process-Provenance">Research-Process Provenance</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Investigative-State">Investigative State</a></li>
+</ul>
+
+<p>These navigational groupings do not constitute an additional canonical scientific taxonomy or imply that each reference corresponds to a separate originating publication.</p>
+
+<p>Individual scientific objects, distinctions, claims, investigative findings, hypotheses, and verification conditions remain governed by their contribution-specific Source Records.</p>
+
+<h4>Associated Scientific Source Record</h4>
 
 <p>Tonucci, C. (2026). <em>Representation and Authority: Scientific Provenance, Epistemic Substitution, and Evidentiary-Relationship Integrity in Structural Stability Science (SSS).</em> Zenodo.</p>
 
 <p><a href="https://doi.org/10.5281/zenodo.24444807">10.5281/zenodo.24444807</a></p>
 
-
-<p>Continuing research includes Structural Correspondence, Investigative State, Epistemic Substitution, Computational Substitution, Dependent Corroboration, architectural identifiability, bibliographic classification, problem-directed retrieval, and successive corrective operations.</p>
+<p>Continuing research includes bibliographic classification, problem-directed retrieval, architectural identifiability, successive corrective operations, scientific authority, and preservation of originating scientific relationships across knowledge systems.</p>
 
 <p>Established scientific contributions, prospective hypotheses, empirical investigations, and continuing research questions remain differentiated.</p>
 
-<h3>Research Methodology &amp; Empirical Operationalization</h3>
+<hr>
 
-<p>Associated methodological investigations concern Structural Identification, researcher-directed discovery, differentiated researcher and computational operations, methodological transfer, structural measurement, falsifiability, and preservation of scientific objects across investigation.</p>
+<h2>III. Research Methodology and Scientific Investigative Processes</h2>
 
-<p><a href="https://doi.org/10.5281/zenodo.24120306">Researcher-Directed Mathematical Discovery Through Structural Identification and AI-Assisted Scientific Interlocution</a></p>
-
-<p>Mathematical proof, scientific identification, computational assistance, empirical verification, and research-process provenance constitute differentiated scientific functions.</p>
-
-<h2>Research Methodology &amp; Scientific Investigative Processes</h2>
-
-<p>Associated methodological investigations within Structural Stability Science address the differentiated functions of originating scientific identification, researcher-directed discovery, mathematical investigation, computational assistance, and preservation of research-process provenance.</p>
+<p>Associated methodological investigations within Structural Stability Science address the differentiated functions of originating scientific identification, researcher-directed discovery, mathematical investigation, computational assistance, methodological transfer, structural measurement, falsifiability, and preservation of research-process provenance.</p>
 
 <p>These contributions retain their independently specified methodological conditions and contribution-specific scientific identities.</p>
 
@@ -247,7 +396,9 @@
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/AI-Assisted-Scientific-Interlocution"><strong>AI-Assisted Scientific Interlocution</strong></a></li>
 </ul>
 
-<p>Researcher agency, mathematical discovery, computational execution, scientific authorship, and independent verification retain differentiated functions.</p>
+<p>Researcher agency, scientific identification, mathematical discovery, computational execution, scientific authorship, empirical verification, and mathematical proof retain differentiated functions.</p>
+
+<p>These methodological investigations maintain relationships with mathematical and epistemic research without establishing exclusive subordination to either independent research program.</p>
 
 <h3>Associated Scientific Source Record</h3>
 
@@ -255,11 +406,9 @@
 
 <p><a href="https://doi.org/10.5281/zenodo.24120306">10.5281/zenodo.24120306</a></p>
 
-
 <hr>
 
-
-<h2>III. Scientific Publications and Source Records</h2>
+<h2>IV. Scientific Publications and Source Records</h2>
 
 <p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Source-Records">Scientific Source Records</a></strong></p>
 
@@ -312,44 +461,9 @@
 
 <p><a href="https://doi.org/10.5281/zenodo.24318830">Scientific Attribution, Source Provenance, and Conditions of Use in Structural Stability Science (SSS)</a></p>
 
-<h2>Scientific Architecture &amp; Source Preservation</h2>
-
-<p>The Structural Stability Science Wiki preserves differentiated navigation across:</p>
-
-<ul>
-<li>The originating scientific method, scientific field, and foundational explanatory theory.</li>
-
-<li>The foundational technical spines, structural mechanics, formalizations, and scientific constraints of DHFT.</li>
-
-<li>The independent Mathematical Research Program.</li>
-
-<li>The independent Epistemic Research Program.</li>
-
-<li>Research methodology and scientific investigative processes.</li>
-
-<li>Originating scientific publications and contribution-specific Source Records.</li>
-
-<li>Somatic Rising Institute institutional scientific stewardship and scientific governance.</li>
-
-<li>All The Way Up professional, educational, technical, and commercial architecture.</li>
-</ul>
-
-<p>Navigation organization does not independently establish scientific derivation, dependency, equivalence, or institutional authority.</p>
-
-<p>Scientific definitions, mathematical statements, empirical determinations, prospective research questions, computational representations, and downstream applications retain their differentiated evidentiary and architectural identities.</p>
-
-<p>This Wiki functions as a secondary scientific reference and research-navigation resource. Originating scientific publications retain primary authority over their respective contributions.</p>
-
-<p>Preservation of originating scientific claims supports accurate attribution, independent scientific examination, mathematical verification, empirical investigation, and scholarly criticism.</p>
-
-<p>Public access, scientific reference, institutional authorization, and commercial deployment remain subject to their respective applicable conditions.</p>
-
-<p><strong>Architectural Reference Update:</strong> December 22, 2026.</p>
-
-
 <hr>
 
-<h2>IV. Somatic Rising Institute (SRI)</h2>
+<h2>V. Somatic Rising Institute (SRI)</h2>
 
 <p><strong>Institutional Scientific Stewardship | Scientific Research | Scientific Governance | Academic Access | Scientific Governed-Use Authorization &amp; Licensing</strong></p>
 
@@ -364,9 +478,9 @@
 <h3>Institutional Scientific Reference</h3>
 
 <ul>
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/SRI-%E2%80%94-Scientific-Governance-&-Access">SRI — Scientific Governance &amp; Access</a></li>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/SRI-%E2%80%94-Scientific-Governance-%26-Access">SRI — Scientific Governance &amp; Access</a></li>
 
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Governance-&-Deployment-Boundaries">Source Governance &amp; Deployment Boundaries</a></li>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Governance-%26-Deployment-Boundaries">Source Governance &amp; Deployment Boundaries</a></li>
 </ul>
 
 <h3>Academic &amp; Institutional Research Access</h3>
@@ -412,7 +526,7 @@
 
 <hr>
 
-<h2>V. All The Way Up Namaste (ATWU)</h2>
+<h2>VI. All The Way Up Namaste (ATWU)</h2>
 
 <p><strong>Separately Classified Downstream Professional &amp; Commercial Architecture</strong></p>
 
@@ -426,7 +540,7 @@
 
 <p><strong><a href="https://allthewayupnamaste.com/">Official All The Way Up Namaste Website</a></strong></p>
 
-<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/ATWU-%E2%80%94-Professional-&-Commercial-Access">ATWU — Professional &amp; Commercial Access</a></p>
+<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/ATWU-%E2%80%94-Professional-%26-Commercial-Access">ATWU — Professional &amp; Commercial Access</a></p>
 
 <h3>A. Professional Application Architecture</h3>
 
@@ -458,10 +572,12 @@
 
 <p>Individual professional applications retain differentiated intellectual functions, scientific dependencies, professional boundaries, and access conditions.</p>
 
+<hr>
+
 <h3>B. Commercial Publication Architecture</h3>
 
 <ul>
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Publications-&-Professional-Reference-Architecture">Scientific Publications &amp; Professional Reference Architecture</a></li>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Publications-%26-Professional-Reference-Architecture">Scientific Publications &amp; Professional Reference Architecture</a></li>
 
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/ATWU-Professional-Publication-Catalog">ATWU Professional Publication Catalog</a></li>
 </ul>
@@ -519,17 +635,27 @@
 
 <p>Catalog identification does not independently establish the availability of a completed digital edition.</p>
 
+<hr>
+
 <h3>C. Professional Education &amp; Continuing Legal Education</h3>
 
-<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Professional-Education-&-Scientific-Foundations">Professional Education &amp; Scientific Foundations</a></strong></p>
+<ul>
+<li><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Professional-Education-%26-Scientific-Foundations">Professional Education &amp; Scientific Foundations</a></strong></li>
+
+<li><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Continuing-Legal-Education-(CLE)">Continuing Legal Education (CLE)</a></strong></li>
+</ul>
 
 <p>ATWU provides differentiated professional educational pathways, including developing Continuing Legal Education offerings, professional workshops, facilitated learning, organizational education, and bounded experiential access.</p>
 
-<p>Professional education remains distinguishable from Professional Reference, certification, independent instructional authority, and operational implementation.</p>
+<p>Professional education, continuing education, scientific foundations, and associated Professional Reference publications retain differentiated educational and commercial functions.</p>
+
+<p>Professional education remains distinguishable from certification, independent instructional authority, and operational implementation.</p>
 
 <p>Program availability, accreditation, credit eligibility, instructional conditions, and applicable access rights are established through individual offerings.</p>
 
 <p><a href="https://allthewayupnamaste.com/professional-education">Official Professional Education &amp; CLE Access</a></p>
+
+<hr>
 
 <h3>D. Technical Intellectual Assets &amp; Operational Resources</h3>
 
@@ -573,6 +699,8 @@
 
 <p><a href="https://allthewayupnamaste.com/the-protocols">The Protocols — Official Operational Access</a></p>
 
+<hr>
+
 <h3>E. Commercial Access Infrastructure</h3>
 
 <p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Stability-Vaults%E2%84%A2">Structural Stability Vaults&trade;</a></strong></p>
@@ -585,9 +713,11 @@
 
 <p><a href="https://allthewayupnamaste.com/the-vaults">Official Structural Stability Vaults Access</a></p>
 
+<hr>
+
 <h3>F. Founder Engagements</h3>
 
-<h3>Founder Engagements</h3>
+<p>Separately scoped Founder engagement pathways include:</p>
 
 <ul>
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Structural-Briefing-Room%E2%84%A2">Structural Briefing Room&trade;</a></li>
@@ -598,49 +728,25 @@
 </ul>
 
 <p>Each Founder engagement retains its differentiated professional function, participation conditions, engagement scope, and applicable access pathway.</p>
-Likewise, the Professional Education subsection should link directly to CLE.
-<h3>Professional Education &amp; Scientific Foundations</h3>
-
-<ul>
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Professional-Education-%26-Scientific-Foundations">Professional Education &amp; Scientific Foundations</a></li>
-
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Continuing-Legal-Education-(CLE)">Continuing Legal Education (CLE)</a></li>
-</ul>
-
-<p>Professional education, continuing education, scientific foundations, and associated Professional Reference publications retain differentiated educational and commercial functions.</p>
-
-
-<p>Separately scoped Founder engagement pathways include:</p>
-
-<ul>
-<li>Structural Briefing Room&trade;.</li>
-
-<li>Strategic Boundary Briefing&trade;.</li>
-
-<li>Structural Briefing Room&trade; Roundtable.</li>
-</ul>
 
 <p>Founder-led orientation, bounded structural analysis, and group engagement remain differentiated from publication access, professional education, technical licensing, and continuing implementation support.</p>
 
 <p><a href="https://allthewayupnamaste.com/structural-briefing-room-1">Official Founder Engagement Access</a></p>
 
+<hr>
+
 <h3>G. Commercial Access, Licensing &amp; Authorized Use</h3>
 
-<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Access,-Licensing-&-Authorized-Use-Directory">Access, Licensing &amp; Authorized-Use Directory</a></strong></p>
+<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Access%2C-Licensing-%26-Authorized-Use-Directory">Access, Licensing &amp; Authorized Use Directory</a></strong></p>
 
 <p>Applicable downstream access and use classifications include:</p>
 
 <ul>
 <li>Individual Professional Reference.</li>
-
 <li>Multi-Seat Professional Reference.</li>
-
 <li>Organizational Internal Use.</li>
-
 <li>Licensed Execution.</li>
-
 <li>Technical Deployment.</li>
-
 <li>Commercial / Embedded Deployment.</li>
 </ul>
 
@@ -657,9 +763,9 @@ Likewise, the Professional Education subsection should link directly to CLE.
 
 <hr>
 
-<h2>VI. Differentiated Institutional &amp; Commercial Engagement</h2>
+<h2>VII. Differentiated Institutional and Commercial Engagement</h2>
 
-<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Institutional-Research-&-Commercial-Engagement-Directory">Institutional Research &amp; Commercial Engagement Directory</a></strong></p>
+<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Institutional-Research-%26-Commercial-Engagement-Directory">Institutional Research &amp; Commercial Engagement Directory</a></strong></p>
 
 <table>
 <thead>
@@ -672,12 +778,12 @@ Likewise, the Professional Education subsection should link directly to CLE.
 
 <tr>
 <td>Academic research, scientific collaboration, institutional affiliation, research funding, and scientific stewardship.</td>
-<td><a href="https://somaticrisinginstitute.org/">Somatic Rising Institute</a></td>
+<td><a href="https://somaticrisinginstitute.org/academic-and-scientific">Somatic Rising Institute — Academic &amp; Scientific Access</a></td>
 </tr>
 
 <tr>
 <td>Scientific Governed-Use Authorization &amp; Licensing.</td>
-<td><a href="https://somaticrisinginstitute.org/governed-use-pathways">Somatic Rising Institute — Scientific Governance</a></td>
+<td><a href="https://somaticrisinginstitute.org/governed-use-pathways">Somatic Rising Institute — Scientific Governed-Use Pathways</a></td>
 </tr>
 
 <tr>
@@ -690,6 +796,11 @@ Likewise, the Professional Education subsection should link directly to CLE.
 <td><a href="https://allthewayupnamaste.com/technical-deployment-1">All The Way Up Namaste — Technical Deployment</a></td>
 </tr>
 
+<tr>
+<td>Founder-led orientation, bounded structural analysis, and group engagement.</td>
+<td><a href="https://allthewayupnamaste.com/structural-briefing-room-1">All The Way Up Namaste — Founder Engagements</a></td>
+</tr>
+
 </tbody>
 </table>
 
@@ -697,17 +808,47 @@ Likewise, the Professional Education subsection should link directly to CLE.
 
 <hr>
 
-<h2>VII. Architectural Preservation &amp; Continuing Development</h2>
+<h2>VIII. Architectural Preservation and Continuing Development</h2>
 
-<p>This Wiki preserves independently identifiable scientific contributions, research programs, methodological investigations, institutional functions, downstream professional applications, commercial publication collections, technical intellectual assets, and authorized access pathways.</p>
+<p>The Structural Stability Science Wiki preserves differentiated navigation across:</p>
 
-<p>Dedicated reference pages are expanded as additional scientific publications, investigative directions, professional applications, and commercial resources are identified.</p>
+<ul>
+<li>The originating scientific method, scientific field, and foundational explanatory theory.</li>
 
-<p>The custom Wiki sidebar provides an expanded preservation index, including established references and reserved entries for future documentation.</p>
+<li>The co-foundational technical spines, structural mechanics, formalizations, and scientific constraints of DHFT.</li>
 
-<p>Reserved references do not independently establish completed scientific findings, finalized definitions, formal mathematical results, released commercial publications, accredited educational programs, or available technical products.</p>
+<li>The independent Mathematical Research Program.</li>
 
-<p>Individual scientific contributions and downstream resources retain their own established scope, development status, and originating provenance.</p>
+<li>The independent Epistemic Research Program.</li>
+
+<li>Research methodology and scientific investigative processes.</li>
+
+<li>Originating scientific publications and contribution-specific Source Records.</li>
+
+<li>Somatic Rising Institute institutional scientific stewardship and scientific governance.</li>
+
+<li>All The Way Up Namaste professional, educational, technical, and commercial architecture.</li>
+
+<li>Differentiated institutional engagement, authorization, licensing, and access pathways.</li>
+</ul>
+
+<p>Navigation organization does not independently establish scientific derivation, dependency, equivalence, or institutional authority.</p>
+
+<p>Scientific definitions, mathematical statements, empirical determinations, prospective research questions, computational representations, and downstream applications retain their differentiated evidentiary and architectural identities.</p>
+
+<p>The custom Wiki sidebar provides consolidated navigation to dedicated scientific, methodological, institutional, and professional reference pages.</p>
+
+<p>Scientific identities without dedicated Wiki pages remain accessible through their applicable originating publications and associated scientific directories.</p>
+
+<p>Identification of a research direction or downstream resource does not independently establish completed scientific findings, finalized definitions, formal mathematical results, released commercial publications, accredited educational programs, or available technical products.</p>
+
+<p>This Wiki functions as a secondary scientific reference and research-navigation resource. Originating scientific publications retain primary authority over their respective contributions.</p>
+
+<p>Preservation of originating scientific claims supports accurate attribution, independent scientific examination, mathematical verification, empirical investigation, and scholarly criticism.</p>
+
+<p>Public access, scientific reference, institutional authorization, and commercial deployment remain subject to their respective applicable conditions.</p>
+
+<p><strong>Architectural Reference Update:</strong> December 22, 2026.</p>
 
 <hr>
 
@@ -726,6 +867,8 @@ Founder, All The Way Up Namaste</p>
 <li><a href="https://www.researchgate.net/profile/Cara-Tonucci">ResearchGate</a></li>
 
 <li><a href="https://zenodo.org/communities/dhft/records">Originating Scientific Publications</a></li>
+
+<li><a href="https://osf.io/9psmd/">Open Science Framework — Scientific Repository</a></li>
 
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science">Structural Stability Science — GitHub Repository</a></li>
 </ul>
