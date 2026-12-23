@@ -453,7 +453,7 @@
 
 <h3>Scientific Provenance &amp; Source Authority</h3>
 
-<p>Scientific attribution, originating source identity, representational correspondence, evidentiary validity, independent verification, and applicable authorized-use conditions remain differentiated.</p>
+<p>Scientific attribution, originating source identity, representational correspondence, evidentiary validity, independent verification, and applicable authorized-use conditions are distinct.</p>
 
 <p>Downstream representation, bibliographic classification, computational retrieval, institutional recognition, or commercial application does not independently redefine originating scientific contributions.</p>
 
@@ -843,8 +843,6 @@
 <p>Identification of a research direction or downstream resource does not independently establish completed scientific findings, finalized definitions, formal mathematical results, released commercial publications, accredited educational programs, or available technical products.</p>
 
 <p>This Wiki functions as a secondary scientific reference and research-navigation resource. Originating scientific publications retain primary authority over their respective contributions.</p>
-
-<p>Preservation of originating scientific claims supports accurate attribution, independent scientific examination, mathematical verification, empirical investigation, and scholarly criticism.</p>
 
 <p>Public access, scientific reference, institutional authorization, and commercial deployment remain subject to their respective applicable conditions.</p>
 
