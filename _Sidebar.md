@@ -86,8 +86,6 @@
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Observation-Surface-%26-Origin-Source">Observation Surface &amp; Origin Source</a></li>
 
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Domain-Specific-Scientific-Research-Directory">Domain-Specific Scientific Research Directory</a></li>
-
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Cross-Language-Scientific-Records">Cross-Language Scientific Records</a></li>
 </ul>
 
 <hr>
@@ -108,6 +106,18 @@
 
 <p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Research-Program"><strong>Epistemic Research Program</strong></a></p>
 
+<h4>Scientific Agency, Attribution &amp; Authority</h4>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Agency">Scientific Agency</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Attribution">Scientific Attribution</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Attributed-Authority">Attributed Authority</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Research-Process-Provenance">Research-Process Provenance</a></li>
+</ul>
+
 <h4>Scientific Representation &amp; Evidentiary Integrity</h4>
 
 <ul>
@@ -126,15 +136,33 @@
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Dependent-Corroboration">Dependent Corroboration</a></li>
 
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Architectural-Identifiability">Architectural Identifiability</a></li>
-
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Agency">Scientific Agency</a></li>
-
-<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Research-Process-Provenance">Research-Process Provenance</a></li>
 </ul>
 
 <hr>
 
-<h3>IV. RESEARCH METHODOLOGY</h3>
+<h3>IV. ECONOMIC RESEARCH</h3>
+
+<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Economic-Research-Program"><strong>Economic Research Program</strong></a></p>
+
+<p><small>Structural conditions of Capacity, value, opportunity, intellectual production, and economic participation.</small></p>
+
+<hr>
+
+<h3>V. CROSS-LANGUAGE RESEARCH</h3>
+
+<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Cross-Language-Research-Program"><strong>Cross-Language Research Program</strong></a></p>
+
+<p><strong>Cross-Language Structural Equivalence and Scientific Representation</strong></p>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Cross-Language-Scientific-Records">Cross-Language Scientific Records</a></li>
+</ul>
+
+<p><small>Independent institutional research program at Somatic Rising Institute (SRI).</small></p>
+
+<hr>
+
+<h3>VI. RESEARCH METHODOLOGY</h3>
 
 <ul>
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Researcher-Directed-Mathematical-Discovery">Researcher-Directed Mathematical Discovery</a></li>
@@ -146,7 +174,7 @@
 
 <hr>
 
-<h3>V. SCIENTIFIC PUBLICATIONS &amp; SOURCE RECORDS</h3>
+<h3>VII. SCIENTIFIC PUBLICATIONS &amp; SOURCE RECORDS</h3>
 
 <ul>
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Source-Records">Scientific Source Records</a></li>
@@ -160,7 +188,7 @@
 
 <hr>
 
-<h3>VI. SOMATIC RISING INSTITUTE (SRI)</h3>
+<h3>VIII. SOMATIC RISING INSTITUTE (SRI)</h3>
 
 <p><strong>Institutional Scientific Stewardship</strong></p>
 
@@ -200,7 +228,7 @@
 
 <hr>
 
-<h3>VII. ALL THE WAY UP (ATWU)</h3>
+<h3>IX. ALL THE WAY UP (ATWU)</h3>
 
 <p><strong>Professional &amp; Commercial Architecture</strong></p>
 
@@ -284,7 +312,7 @@
 
 <hr>
 
-<h3>VIII. INSTITUTIONAL &amp; COMMERCIAL ENGAGEMENT</h3>
+<h3>X. INSTITUTIONAL &amp; COMMERCIAL ENGAGEMENT</h3>
 
 <ul>
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Institutional-Research-%26-Commercial-Engagement-Directory">Institutional Research &amp; Commercial Engagement Directory</a></li>
@@ -307,9 +335,18 @@ Structural Identification Method (SIM)</p>
 <p>Foundational Explanatory Theory:<br>
 Dimensional Human Field Theory (DHFT)</p>
 
-<p>Independent Research Programs:<br>
+<p>Independent Scientific Research Programs:<br>
 Mathematical Research<br>
 Epistemic Research</p>
+
+<p>Economic Research:<br>
+Structural Conditions of Capacity, Value, and Opportunity</p>
+
+<p>Independent Institutional Research Program:<br>
+Cross-Language Structural Equivalence and Scientific Representation</p>
+
+<p>Institutional Research Organization &amp; Stewardship:<br>
+Somatic Rising Institute (SRI)</p>
 
 <p><a href="https://orcid.org/0009-0003-9048-5821">ORCID: 0009-0003-9048-5821</a></p>
 
@@ -320,3 +357,4 @@ Epistemic Research</p>
 <p><small>Originating scientific publications retain authority over their respective definitions, scientific relationships, formal conditions, and contribution-specific claims.</small></p>
 
 <p><small>&copy; 2026 Cara Tonucci.</small></p>
+
