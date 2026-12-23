@@ -1,6 +1,6 @@
 <h1>Structural Stability Science (SSS)</h1>
 
-<p><strong>Scientific Source Architecture | Independent Mathematical Research | Independent Epistemic Research | Research Methodology | Scientific Governance | Professional &amp; Commercial Architecture</strong></p>
+<p><strong>Originating Scientific Architecture | Independent Mathematical Research | Independent Epistemic Research | Economic Research | Cross-Language Research | Research Methodology | Scientific Governance | Professional &amp; Commercial Architecture</strong></p>
 
 <p><strong>Scientific Founder &amp; Originating Source Authority: Cara Tonucci</strong></p>
 
@@ -15,6 +15,10 @@
 <p>The Structural Identification Method (SIM) retains its identity as the originating scientific method. Dimensional Human Field Theory (DHFT) retains its identity as a distinct explanatory theory within SSS, including its co-foundational technical spines of Dimensional Human Physics (DHP) and Dimensional Self Architecture (DSA).</p>
 
 <p>The independent Mathematical Research Program and independent Epistemic Research Program are situated directly within Structural Stability Science. Each retains its independently specified scientific objects, research questions, methodological conditions, publication lineage, and evidentiary requirements.</p>
+
+<p>Economic Research encompasses scientific investigations of the structural conditions governing Capacity, value, opportunity, intellectual production, and economic participation.</p>
+
+<p>Cross-Language Structural Equivalence and Scientific Representation is an independent institutional research program at Somatic Rising Institute (SRI).</p>
 
 <p>This GitHub Wiki provides secondary scientific reference, architectural identification, research navigation, contribution-specific source routing, and differentiated institutional and professional access.</p>
 
@@ -39,8 +43,8 @@
 </tr>
 
 <tr>
-<td><a href="#ii-independent-scientific-research-programs">Independent Scientific Research Programs</a></td>
-<td>Independent mathematical and epistemic research.</td>
+<td><a href="#ii-scientific-research-programs-and-investigative-directions">Scientific Research Programs &amp; Investigative Directions</a></td>
+<td>Independent mathematical and epistemic research, economic research, and cross-language scientific research.</td>
 </tr>
 
 <tr>
@@ -83,6 +87,8 @@
 <p><strong>Structural Identification Method (SIM) &rarr; Structural Stability Science (SSS) &rarr; Dimensional Human Field Theory (DHFT).</strong></p>
 
 <p>The originating scientific method, scientific field, and foundational explanatory system retain differentiated identities, functions, and scientific dependencies.</p>
+
+<p>Originating scientific architecture, scientific representation, and attributed authority are non-equivalent.</p>
 
 <p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Architecture-%26-Research-Directory">Scientific Architecture &amp; Research Directory</a></strong></p>
 
@@ -264,7 +270,13 @@
 
 <p>Scientific governance records remain distinguishable from originating structural mechanics, scientific validity conditions, mathematical proof requirements, and empirical verification.</p>
 
-<p><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Governance-%26-Deployment-Boundaries">Source Governance &amp; Deployment Boundaries</a></p>
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Attribution">Scientific Attribution</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Attributed-Authority">Attributed Authority</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Governance-%26-Deployment-Boundaries">Source Governance &amp; Deployment Boundaries</a></li>
+</ul>
 
 <h4>Contribution-Specific Scientific Provenance</h4>
 
@@ -300,11 +312,11 @@
 
 <hr>
 
-<h2>II. Independent Scientific Research Programs</h2>
+<h2>II. Scientific Research Programs and Investigative Directions</h2>
 
-<p>Structural Stability Science encompasses independently established research programs that retain their own scientific objects, investigative methods, formal conditions, research objectives, and originating publications.</p>
+<p>Structural Stability Science encompasses differentiated scientific investigations and independently established research programs with their respective scientific objects, investigative methods, formal conditions, research objectives, and originating publications.</p>
 
-<p>Their placement within SSS does not independently establish derivation from DHFT or require instantiation of Load–Capacity–Boundary mechanics.</p>
+<p>The placement of independent scientific research programs within SSS does not independently establish derivation from DHFT or require instantiation of Load–Capacity–Boundary mechanics.</p>
 
 <h3>Independent Mathematical Research Program</h3>
 
@@ -316,7 +328,7 @@
 
 <p>Adjoint Gain Theory constitutes an independently identifiable mathematical research architecture within the program.</p>
 
-<h4>Associated Scientific Source Records</h4>
+<h4>Scientific Source Records</h4>
 
 <p><a href="https://doi.org/10.5281/zenodo.24117919">Adjoint Gain Theory: Structural Identification and Mathematical Architecture</a></p>
 
@@ -328,7 +340,7 @@
 
 <h3>Independent Epistemic Research Program</h3>
 
-<p><strong>Scientific Provenance | Representation &amp; Authority | Evidentiary-Relationship Integrity | Scientific Agency | Investigative Continuity</strong></p>
+<p><strong>Scientific Provenance | Representation &amp; Authority | Evidentiary-Relationship Integrity | Scientific Agency | Scientific Attribution | Investigative Continuity</strong></p>
 
 <p>The Epistemic Research Program within Structural Stability Science comprises independently specified investigations concerning scientific knowledge, originating source relationships, representational transformation, evidentiary integrity, and scientific investigative processes.</p>
 
@@ -358,11 +370,19 @@
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Architectural-Identifiability">Architectural Identifiability</a></li>
 </ul>
 
-<h4>Scientific Agency &amp; Investigative Continuity</h4>
+<h4>Scientific Agency, Attribution &amp; Authority</h4>
 
 <ul>
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Agency">Scientific Agency</a></li>
 
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Attribution">Scientific Attribution</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Attributed-Authority">Attributed Authority</a></li>
+</ul>
+
+<h4>Investigative Continuity &amp; Provenance</h4>
+
+<ul>
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Research-Process-Provenance">Research-Process Provenance</a></li>
 
 <li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Investigative-State">Investigative State</a></li>
@@ -372,15 +392,81 @@
 
 <p>Individual scientific objects, distinctions, claims, investigative findings, hypotheses, and verification conditions remain governed by their contribution-specific Source Records.</p>
 
-<h4>Associated Scientific Source Record</h4>
+<h4>Scientific Source Records</h4>
 
 <p>Tonucci, C. (2026). <em>Representation and Authority: Scientific Provenance, Epistemic Substitution, and Evidentiary-Relationship Integrity in Structural Stability Science (SSS).</em> Zenodo.</p>
 
 <p><a href="https://doi.org/10.5281/zenodo.24444807">10.5281/zenodo.24444807</a></p>
 
+<p>Tonucci, C. (2026). <em>Scientific Attribution, Source Provenance, and Conditions of Use in Structural Stability Science (SSS).</em> Zenodo.</p>
+
+<p><a href="https://doi.org/10.5281/zenodo.24318830">10.5281/zenodo.24318830</a></p>
+
 <p>Continuing research includes bibliographic classification, problem-directed retrieval, architectural identifiability, successive corrective operations, scientific authority, and preservation of originating scientific relationships across knowledge systems.</p>
 
 <p>Established scientific contributions, prospective hypotheses, empirical investigations, and continuing research questions remain differentiated.</p>
+
+<hr>
+
+<h3>Economic Research Program</h3>
+
+<p><strong>Structural Conditions of Capacity, Value, and Opportunity</strong></p>
+
+<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Economic-Research-Program">Economic Research Program</a></strong></p>
+
+<p>The research program encompasses scientific investigations of the structural conditions governing Capacity, value, opportunity, intellectual production, and economic participation.</p>
+
+<h4>Research Directions</h4>
+
+<ul>
+<li>Economics of Capacity and Load Distribution.</li>
+
+<li>Economics of Scientific Innovation.</li>
+
+<li>Epistemic Infrastructure and Intellectual Value.</li>
+
+<li>Commercial Intermediation and Opportunity Identification.</li>
+
+<li>Institutional Optimization and Economic Displacement.</li>
+
+<li>Decision Integrity and Capital Allocation.</li>
+</ul>
+
+<p>Individual economic investigations retain their respective scientific questions, hypotheses, methodological conditions, evidentiary requirements, and investigative status.</p>
+
+<hr>
+
+<h3>Cross-Language Research Program</h3>
+
+<p><strong>Cross-Language Structural Equivalence and Scientific Representation</strong></p>
+
+<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Cross-Language-Research-Program">Cross-Language Research Program</a></strong></p>
+
+<p>Independent institutional research program at Somatic Rising Institute (SRI).</p>
+
+<p>The program encompasses scientific investigations of the preservation of identified scientific objects, governing relationships, causal structure, and methodological conditions across linguistic and representational transformations.</p>
+
+<h4>Research Directions</h4>
+
+<ul>
+<li>Cross-Language Structural Equivalence.</li>
+
+<li>Causal and Grammatical Order.</li>
+
+<li>Methodological Transfer.</li>
+
+<li>Machine-Mediated Linguistic Transformation.</li>
+
+<li>Multilingual Scientific Diffusion.</li>
+
+<li>Empirical and Formal Investigation.</li>
+</ul>
+
+<p>Spanish provides an initial language instantiation and investigative context.</p>
+
+<p><strong><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Cross-Language-Scientific-Records">Cross-Language Scientific Records</a></strong></p>
+
+<p>Individual investigations retain their respective scientific objects, methodological conditions, source relationships, investigative status, and verification requirements.</p>
 
 <hr>
 
@@ -400,7 +486,7 @@
 
 <p>These methodological investigations maintain relationships with mathematical and epistemic research without establishing exclusive subordination to either independent research program.</p>
 
-<h3>Associated Scientific Source Record</h3>
+<h3>Scientific Source Record</h3>
 
 <p>Tonucci, C. (2026). <em>Researcher-Directed Mathematical Discovery Through Structural Identification and AI-Assisted Scientific Interlocution.</em> Zenodo.</p>
 
@@ -459,7 +545,23 @@
 
 <p>Originating source authority does not replace independent scientific criticism, mathematical verification, empirical investigation, or scholarly examination.</p>
 
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Scientific-Attribution">Scientific Attribution</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Attributed-Authority">Attributed Authority</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Source-Integrity">Source Integrity</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Architectural-Identifiability">Architectural Identifiability</a></li>
+</ul>
+
+<h3>Scientific Source Records</h3>
+
+<p><a href="https://doi.org/10.5281/zenodo.24949247">Structural Stability Science (SSS): Research Architecture, Scientific Investigations, and Extension Landscape</a></p>
+
 <p><a href="https://doi.org/10.5281/zenodo.24318830">Scientific Attribution, Source Provenance, and Conditions of Use in Structural Stability Science (SSS)</a></p>
+
+<p><a href="https://doi.org/10.5281/zenodo.24444807">Representation and Authority: Scientific Provenance, Epistemic Substitution, and Evidentiary-Relationship Integrity in Structural Stability Science (SSS)</a></p>
 
 <hr>
 
@@ -474,6 +576,20 @@
 <p>Scientific architecture and institutional research organization remain differentiated. Institutional research initiatives may encompass multiple scientific programs, and scientific programs may support multiple institutional research initiatives.</p>
 
 <p><strong><a href="https://somaticrisinginstitute.org/">Official Somatic Rising Institute Website</a></strong></p>
+
+<h3>Scientific Research Programs &amp; Institutional Research Organization</h3>
+
+<ul>
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Mathematical-Research-Program">Independent Mathematical Research Program</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Epistemic-Research-Program">Independent Epistemic Research Program</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Economic-Research-Program">Economic Research Program</a></li>
+
+<li><a href="https://github.com/Cara-Tonucci/Structural-Stability-Science/wiki/Cross-Language-Research-Program">Cross-Language Structural Equivalence and Scientific Representation</a></li>
+</ul>
+
+<p>Individual research programs retain their respective scientific identities, methodological conditions, investigative status, publication lineages, and institutional relationships.</p>
 
 <h3>Institutional Scientific Reference</h3>
 
@@ -821,7 +937,13 @@
 
 <li>The independent Epistemic Research Program.</li>
 
+<li>The Economic Research Program.</li>
+
+<li>The independent institutional research program in Cross-Language Structural Equivalence and Scientific Representation.</li>
+
 <li>Research methodology and scientific investigative processes.</li>
+
+<li>Scientific agency, scientific attribution, attributed authority, and originating scientific architecture.</li>
 
 <li>Originating scientific publications and contribution-specific Source Records.</li>
 
@@ -846,7 +968,7 @@
 
 <p>Public access, scientific reference, institutional authorization, and commercial deployment remain subject to their respective applicable conditions.</p>
 
-<p><strong>Architectural Reference Update:</strong> December 22, 2026.</p>
+<p><strong>Architectural Reference Update:</strong> December 23, 2026.</p>
 
 <hr>
 
@@ -856,6 +978,8 @@
 Scientific Founder, Structural Stability Science (SSS)<br>
 Originating Researcher, Structural Identification Method (SIM) &amp; Dimensional Human Field Theory (DHFT)<br>
 Founder, Independent Mathematical &amp; Epistemic Research Programs<br>
+Originating Researcher, Economic Research Program<br>
+Founder, Cross-Language Structural Equivalence and Scientific Representation Research Program<br>
 Founder, Somatic Rising Institute<br>
 Founder, All The Way Up Namaste</p>
 
@@ -883,6 +1007,10 @@ Founder, All The Way Up Namaste</p>
 
 <p><strong>Independent Scientific Research:</strong> Mathematical Research Program &amp; Epistemic Research Program.</p>
 
+<p><strong>Economic Research:</strong> Structural Conditions of Capacity, Value, and Opportunity.</p>
+
+<p><strong>Independent Institutional Research Program:</strong> Cross-Language Structural Equivalence and Scientific Representation.</p>
+
 <p><strong>Institutional Scientific Stewardship:</strong> Somatic Rising Institute.</p>
 
 <p><strong>Downstream Professional &amp; Commercial Architecture:</strong> All The Way Up Namaste.</p>
@@ -890,3 +1018,4 @@ Founder, All The Way Up Namaste</p>
 <p><em>This repository provides secondary scientific reference, architectural preservation, and differentiated navigation. Originating scientific publications retain authority over their respective scientific contributions.</em></p>
 
 <p>&copy; 2026 Cara Tonucci. All rights reserved, subject to applicable law and publication-specific licenses.</p>
+
